@@ -1,0 +1,13 @@
+/.idea
+/images/processed/*
+/images/extractions/*
+/images/nir/*
+/images/*
+/resources/images/*
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+/model/mask_r_cnn/old/model.pth
+/resources/models/mask_r_cnn/model.pth
